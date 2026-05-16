@@ -60,7 +60,7 @@ public class Employee extends Worker {
     }
 }
 
-public class Manager extends Employee implements BonusReceivable {
+class Manager extends Employee implements BonusReceivable {
     private int bonus;
 
     @Override
@@ -69,7 +69,7 @@ public class Manager extends Employee implements BonusReceivable {
     }
 }
 
-public class Contractor extends Worker {
+class Contractor extends Worker {
     private int hourlyRate;
 
     public void increaseHourlyRate(int increment) {
@@ -77,7 +77,7 @@ public class Contractor extends Worker {
     }
 }
 
-public class ContractorManager extends Contractor implements BonusReceivable {
+class ContractorManager extends Contractor implements BonusReceivable {
     private int bonus;
 
     @Override

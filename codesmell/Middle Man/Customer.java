@@ -29,6 +29,15 @@
 //         return customer.getEmail();
 //     }
 // }
+//
+// public class Client {
+//     private CustomerManager manager = new CustomerManager();
+//     
+//     public void printInfo() {
+//         System.out.println(manager.getCustomerName());
+//     }
+// }
+
 public class Customer {
     private String name;
     private String email;
@@ -41,5 +50,12 @@ public class Customer {
     }
 }
 
-// Ensure clients use `Customer` methods directly instead of `CustomerManager` delegation
+class Client {
+    private Customer customer = new Customer();
+    
+    public void printInfo() {
+        // Clients use `Customer` methods directly instead of `CustomerManager` delegation
+        System.out.println(customer.getName());
+    }
+}
 

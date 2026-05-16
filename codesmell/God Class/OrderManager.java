@@ -1,3 +1,5 @@
+import java.util.List;
+import java.util.ArrayList;
 // Scenario:
 // The `OrderManager` class is responsible for too many tasks — from order creation to shipping, 
 // payment processing, and email notification. If a bug occurs in the `createOrder()` method, 

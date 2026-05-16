@@ -7,14 +7,21 @@
 // to ensure the method isn’t referenced elsewhere.
 // Apply the **Remove Dead Code** refactoring technique.
 
+// public class PaymentService {
+//     
+//     public void processPayment(double amount) {
+//         System.out.println("Processing payment of $" + amount);
+//     }
+// 
+//     // This method is never called
+//     public void printDebugInfo() {
+//         System.out.println("Debug info: payment module");
+//     }
+// }
+
 public class PaymentService {
     
     public void processPayment(double amount) {
         System.out.println("Processing payment of $" + amount);
     }
-
-    // This method is never called
-//     public void printDebugInfo() {
-//         System.out.println("Debug info: payment module");
-//     }
 }

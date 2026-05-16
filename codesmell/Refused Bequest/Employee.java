@@ -35,7 +35,7 @@
 //     // Developer doesn't need the functionality related to salary adjustment
 // }
 
-public class Person {
+class Person {
     protected String name;
     protected int salary;
 
@@ -58,10 +58,10 @@ public class Employee extends Person {
     }
 }
 
-public class Manager extends Person {
+class Manager extends Person {
     private int bonus;
 }
 
-public class Developer extends Person {
+class Developer extends Person {
     private String programmingLanguage;
 }

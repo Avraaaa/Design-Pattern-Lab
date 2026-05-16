@@ -41,7 +41,7 @@ public class Order {
     }
 }
 
-public class Customer {
+class Customer {
     private Address address;
 
     public String getZipCode() {
@@ -49,7 +49,7 @@ public class Customer {
     }
 }
 
-public class Address {
+class Address {
     private String zipCode;
 
     public String getZipCode() {

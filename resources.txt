@@ -1,0 +1,135 @@
+DUPLICATE CODE
+Refactoring Guru - Duplicate Code: [https://refactoring.guru/smells/duplicate-code](https://refactoring.guru/smells/duplicate-code)
+Refactoring Guru - Extract Method: [https://refactoring.guru/extract-method](https://refactoring.guru/extract-method)
+Refactoring Guru - Extract Class: [https://refactoring.guru/extract-class](https://refactoring.guru/extract-class)
+Refactoring Guru - Pull Up Method: [https://refactoring.guru/pull-up-method](https://refactoring.guru/pull-up-method)
+Refactoring Guru - Form Template Method: [https://refactoring.guru/form-template-method](https://refactoring.guru/form-template-method)
+
+LONG METHOD
+Refactoring Guru - Long Method: [https://refactoring.guru/smells/long-method](https://refactoring.guru/smells/long-method)
+Refactoring Guru - Extract Method: [https://refactoring.guru/extract-method](https://refactoring.guru/extract-method)
+Refactoring Guru - Replace Temp with Query: [https://refactoring.guru/replace-temp-with-query](https://refactoring.guru/replace-temp-with-query)
+Refactoring Guru - Introduce Parameter Object: [https://refactoring.guru/introduce-parameter-object](https://refactoring.guru/introduce-parameter-object)
+Refactoring Guru - Preserve Whole Object: [https://refactoring.guru/preserve-whole-object](https://refactoring.guru/preserve-whole-object)
+Refactoring Guru - Replace Method with Method Object: [https://refactoring.guru/replace-method-with-method-object](https://refactoring.guru/replace-method-with-method-object)
+Refactoring Guru - Decompose Conditional: [https://refactoring.guru/decompose-conditional](https://refactoring.guru/decompose-conditional)
+
+LARGE CLASS / GOD CLASS
+Refactoring Guru - Large Class: [https://refactoring.guru/smells/large-class](https://refactoring.guru/smells/large-class)
+Refactoring Guru - Extract Class: [https://refactoring.guru/extract-class](https://refactoring.guru/extract-class)
+Refactoring Guru - Extract Subclass: [https://refactoring.guru/extract-subclass]()
+Refactoring Guru - Extract Interface: [https://refactoring.guru/extract-interface]()
+
+LONG PARAMETER LIST
+Refactoring Guru - Long Parameter List: [https://refactoring.guru/smells/long-parameter-list]()
+Refactoring Guru - Introduce Parameter Object: [https://refactoring.guru/introduce-parameter-object](https://refactoring.guru/introduce-parameter-object)
+Refactoring Guru - Replace Parameter with Method Call: [https://refactoring.guru/replace-parameter-with-method-call]()
+Refactoring Guru - Preserve Whole Object: [https://refactoring.guru/preserve-whole-object](https://refactoring.guru/preserve-whole-object)
+
+DATA CLUMPS
+Refactoring Guru - Data Clumps: [https://refactoring.guru/smells/data-clumps]()
+Refactoring Guru - Extract Class: [https://refactoring.guru/extract-class](https://refactoring.guru/extract-class)
+Refactoring Guru - Introduce Parameter Object: [https://refactoring.guru/introduce-parameter-object](https://refactoring.guru/introduce-parameter-object)
+Refactoring Guru - Preserve Whole Object: [https://refactoring.guru/preserve-whole-object](https://refactoring.guru/preserve-whole-object)
+
+PRIMITIVE OBSESSION
+Refactoring Guru - Primitive Obsession: [https://refactoring.guru/smells/primitive-obsession]()
+Refactoring Guru - Replace Primitive with Object: [https://refactoring.guru/replace-data-value-with-object]()
+Refactoring Guru - Replace Type Code with Class: [https://refactoring.guru/replace-type-code-with-class]()
+Refactoring Guru - Replace Type Code with Subclasses: [https://refactoring.guru/replace-type-code-with-subclasses]()
+Refactoring Guru - Replace Type Code with State/Strategy: [https://refactoring.guru/replace-type-code-with-state-strategy]()
+
+SWITCH STATEMENTS
+Refactoring Guru - Switch Statements: [https://refactoring.guru/smells/switch-statements]()
+Refactoring Guru - Replace Conditional with Polymorphism: [https://refactoring.guru/replace-conditional-with-polymorphism]()
+Refactoring Guru - Replace Type Code with Subclasses: [https://refactoring.guru/replace-type-code-with-subclasses]()
+Refactoring Guru - Replace Parameter with Explicit Methods: [https://refactoring.guru/replace-parameter-with-explicit-methods]()
+
+LAZY CLASS
+Refactoring Guru - Lazy Class: [https://refactoring.guru/smells/lazy-class]()
+Refactoring Guru - Inline Class: [https://refactoring.guru/inline-class]()
+Refactoring Guru - Collapse Hierarchy: [https://refactoring.guru/collapse-hierarchy]()
+
+SPECULATIVE GENERALITY
+Refactoring Guru - Speculative Generality: [https://refactoring.guru/smells/speculative-generality]()
+Refactoring Guru - Collapse Hierarchy: [https://refactoring.guru/collapse-hierarchy]()
+Refactoring Guru - Inline Class: [https://refactoring.guru/inline-class]()
+Refactoring Guru - Remove Parameter: [https://refactoring.guru/remove-parameter]()
+
+TEMPORARY FIELD
+Refactoring Guru - Temporary Field: [https://refactoring.guru/smells/temporary-field]()
+Refactoring Guru - Remove Temporary Field: [https://refactoring.guru/remove-setting-method]()
+Refactoring Guru - Extract Class: [https://refactoring.guru/extract-class](https://refactoring.guru/extract-class)
+Refactoring Guru - Introduce Null Object: [https://refactoring.guru/introduce-null-object]()
+
+MESSAGE CHAINS
+Refactoring Guru - Message Chains: [https://refactoring.guru/smells/message-chains]()
+Refactoring Guru - Hide Delegate: [https://refactoring.guru/hide-delegate]()
+Refactoring Guru - Extract Method: [https://refactoring.guru/extract-method](https://refactoring.guru/extract-method)
+Refactoring Guru - Move Method: [https://refactoring.guru/move-method]()
+
+MIDDLE MAN
+Refactoring Guru - Middle Man: [https://refactoring.guru/smells/middle-man]()
+Refactoring Guru - Remove Middle Man: [https://refactoring.guru/remove-middle-man]()
+Refactoring Guru - Inline Method: [https://refactoring.guru/inline-method]()
+
+INAPPROPRIATE INTIMACY
+Refactoring Guru - Inappropriate Intimacy: [https://refactoring.guru/smells/inappropriate-intimacy]()
+Refactoring Guru - Move Method: [https://refactoring.guru/move-method]()
+Refactoring Guru - Move Field: [https://refactoring.guru/move-field]()
+Refactoring Guru - Extract Class: [https://refactoring.guru/extract-class](https://refactoring.guru/extract-class)
+Refactoring Guru - Change Bidirectional Association to Unidirectional: [https://refactoring.guru/change-bidirectional-association-to-unidirectional]()
+
+REFUSED BEQUEST
+Refactoring Guru - Refused Bequest: [https://refactoring.guru/smells/refused-bequest]()
+Refactoring Guru - Replace Inheritance with Delegation: [https://refactoring.guru/replace-inheritance-with-delegation]()
+Refactoring Guru - Extract Superclass: [https://refactoring.guru/extract-superclass]()
+
+PARALLEL INHERITANCE HIERARCHIES
+Refactoring Guru - Parallel Inheritance Hierarchies: [https://refactoring.guru/smells/parallel-inheritance-hierarchies]()
+Refactoring Guru - Extract Superclass: [https://refactoring.guru/extract-superclass]()
+Refactoring Guru - Move Method: [https://refactoring.guru/move-method]()
+Refactoring Guru - Move Field: [https://refactoring.guru/move-field]()
+
+SHOTGUN SURGERY
+Refactoring Guru - Shotgun Surgery: [https://refactoring.guru/smells/shotgun-surgery]()
+Refactoring Guru - Move Method: [https://refactoring.guru/move-method]()
+Refactoring Guru - Move Field: [https://refactoring.guru/move-field]()
+Refactoring Guru - Inline Class: [https://refactoring.guru/inline-class]()
+
+COMMENTS
+Refactoring Guru - Comments: [https://refactoring.guru/smells/comments]()
+Refactoring Guru - Extract Method: [https://refactoring.guru/extract-method](https://refactoring.guru/extract-method)
+Refactoring Guru - Rename Method: [https://refactoring.guru/rename-method]()
+Refactoring Guru - Introduce Assertion: [https://refactoring.guru/introduce-assertion]()
+
+DATA CLASS
+Refactoring Guru - Data Class: [https://refactoring.guru/smells/data-class]()
+Refactoring Guru - Encapsulate Field: [https://refactoring.guru/encapsulate-field]()
+Refactoring Guru - Encapsulate Collection: [https://refactoring.guru/encapsulate-collection]()
+Refactoring Guru - Remove Setting Method: [https://refactoring.guru/remove-setting-method]()
+Refactoring Guru - Move Method: [https://refactoring.guru/move-method]()
+
+DEAD CODE
+Refactoring Guru - Dead Code: [https://refactoring.guru/smells/dead-code]()
+Refactoring Guru - Inline Class: [https://refactoring.guru/inline-class]()
+Refactoring Guru - Collapse Hierarchy: [https://refactoring.guru/collapse-hierarchy]()
+Refactoring Guru - Remove Parameter: [https://refactoring.guru/remove-parameter]()
+
+FEATURE ENVY
+Refactoring Guru - Feature Envy: [https://refactoring.guru/smells/feature-envy]()
+Refactoring Guru - Move Method: [https://refactoring.guru/move-method]()
+Refactoring Guru - Extract Method: [https://refactoring.guru/extract-method](https://refactoring.guru/extract-method)
+
+INTRODUCE FOREIGN METHOD
+Refactoring Guru - Introduce Foreign Method: [https://refactoring.guru/introduce-foreign-method]()
+
+DIVERGENT CHANGE
+Refactoring Guru - Divergent Change: [https://refactoring.guru/smells/divergent-change]()
+Refactoring Guru - Extract Class: [https://refactoring.guru/extract-class](https://refactoring.guru/extract-class)
+Refactoring Guru - Move Method: [https://refactoring.guru/move-method]()
+
+INCOMPLETE LIBRARY CLASS
+Refactoring Guru - Incomplete Library Class: [https://refactoring.guru/smells/incomplete-library-class]()
+Refactoring Guru - Introduce Foreign Method: [https://refactoring.guru/introduce-foreign-method]()
+Refactoring Guru - Introduce Local Extension: [https://refactoring.guru/introduce-local-extension]()

@@ -43,7 +43,7 @@ public class InvoiceService {
     }
 }
 
-public class ReceiptService {
+class ReceiptService {
     public void printReceipt(Order order) {
         System.out.println("Receipt Total: " + OrderCalculator.calculateTotalWithTax(order));
     }

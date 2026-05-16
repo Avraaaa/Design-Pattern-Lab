@@ -29,11 +29,11 @@
 //         System.out.println("Processing offline payment of amount: " + amount);
 //     }
 // }
-interface Order {
+interface Payable {
     void processPayment(double amount);
 }
 
-public class OnlineOrder implements Order {
+class OnlineOrder implements Payable {
     private String customerName;
     private String orderDetails;
 
@@ -43,7 +43,7 @@ public class OnlineOrder implements Order {
     }
 }
 
-public class OfflineOrder implements Order {
+class OfflineOrder implements Payable {
     private String customerName;
     private String orderDetails;
 

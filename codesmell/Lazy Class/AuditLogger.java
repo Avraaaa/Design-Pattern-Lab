@@ -12,7 +12,21 @@
 //         System.out.println("Audit Log: " + message);
 //     }
 // }
+//
+// public class OrderService {
+//     private AuditLogger logger = new AuditLogger();
+//
+//     public void placeOrder(String orderId) {
+//         logger.log("Order placed: " + orderId);
+//     }
+// }
 
-// Usage of AuditLogger logic is now inlined where it is needed, e.g.
-// System.out.println("Audit Log: " + message);
+public class AuditLogger {
+    // Empty class should other classes require it.
+}
 
+class OrderService {
+    public void placeOrder(String orderId) {
+        System.out.println("Audit Log: Order placed: " + orderId);
+    }
+}

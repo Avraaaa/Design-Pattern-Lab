@@ -9,11 +9,11 @@
 // rather than storing it in the object. 
 // Apply the **Remove Temporary Field** refactoring technique.
 
-public class Employee {
-    private String name;
-    private int salary;
-    // private int tempSalary; // This field is used temporarily only for one operation
-
+// public class Employee {
+//     private String name;
+//     private int salary;
+//     private int tempSalary; // This field is used temporarily only for one operation
+// 
 //     public void giveRaise(int raiseAmount) {
 //         tempSalary = salary + raiseAmount; // Temporary field used for salary adjustment
 //     }
@@ -22,6 +22,12 @@ public class Employee {
 //         salary = tempSalary; // Applying the raise
 //         tempSalary = 0; // Reset temporary field
 //     }
+// }
+
+public class Employee {
+    private String name;
+    private int salary;
+
     public void applyRaise(int raiseAmount) {
         salary = salary + raiseAmount;
     }
