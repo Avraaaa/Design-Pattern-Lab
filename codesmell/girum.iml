@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Alternate Classes with Different Interfaces" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Comments" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Data Class" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Data Clump" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Dead Code" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Divergent Change" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Duplicate Code" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Feature Envy" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/God Class" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Inappropriate Intimacy" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Incomplete Library Class" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Long Method" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Long Parameter List" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Message Chains" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Middle Man" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Parallel Inheritance Hierarchies" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/PrimitiveObsession" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Refused Bequest" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Shotgun Surgery" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Speculative Generality" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Switch Statements" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Temporary Field" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
